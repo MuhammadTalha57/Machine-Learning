@@ -1,2 +1,1 @@
-# Machine-Learning
-Repo for practicing and learning machine learning.
+Collection of algorithms I've learnt so far in Machine Learning.
